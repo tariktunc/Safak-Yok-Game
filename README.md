@@ -31,14 +31,14 @@
 
 ## Oyna
 
-### Masaüstü (Windows .exe)
+### Masaüstü (Windows)
 
-1. Sayfanın üstündeki yeşil **`< > Code`** butonuna tıkla → **Download ZIP**
-2. ZIP'i çıkart → **`EXE DOSYASI`** klasörüne gir
-3. **`SafakYok.exe`** dosyasına çift tıkla
+Hazır `.exe` GitHub'da yayınlanmıyor. Node.js v18+ kurup kaynaktan çalıştır:
 
-> **Windows Defender uyarısı** çıkarsa → "Daha fazla bilgi" → "Yine de çalıştır"
-> *(İmzasız uygulama olduğu için normaldir.)*
+```
+npm install
+npm run dev
+```
 
 ### Tarayıcı / Mobil
 
